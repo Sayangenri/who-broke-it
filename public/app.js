@@ -38,6 +38,7 @@ function reset() {
   $('case-title').textContent = current.title;
   $('complaint').textContent = open.complaint;
   const newest = recording.events.findLast((e) => e.type === 'verdict' && e.index === suspects.length - 1);
+  $('crime').replaceChildren();
   setPhoto($('crime'), pic(newest.shot), 'The app today, with the bug');
   $('crime-is').textContent = 'The app today'; $('crime').className = 'photo';
   $('wall').classList.remove('solved');
