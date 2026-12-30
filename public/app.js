@@ -26,6 +26,7 @@ async function choose(id) {
   if (mine !== token) return;
   if (!r) { say("I can't open this file right now. Please reload the page."); return; }
   recording = r;
+  for (const e of r.events) if (e.shot) new Image().src = pic(e.shot);
   reset();
 }
 
@@ -156,7 +157,9 @@ async function step(e, mine) {
   if (e.type === 'verdict') {
     at(e.index).classList.remove('works', 'broken', 'skip'); at(e.index).classList.add(e.verdict);
     addPhoto(e);
-    if (e.shot) setPhoto($('crime'), pic(e.shot), `Version #${e.index + 1}. ${e.note}`); else $('crime').replaceChildren(el('span', { className: 'none', textContent: 'It never opened.' }));
+    if (e.shot) await setPhoto($('crime'), pic(e.shot), `Version #${e.index + 1}. ${e.note}`);
+    else { delete $('crime').dataset.src; $('crime').replaceChildren(el('span', { className: 'none', textContent: 'It never opened.' })); }
+    if (mine !== token) return;
     $('crime').className = `photo ${e.verdict}`; $('crime-is').textContent = `Version #${e.index + 1}: ${RESULT[e.verdict].toLowerCase()}`;
     say(`#${e.index + 1}: ${{ works: 'the bug is not there yet.', broken: 'already broken.', skip: "I can't tell." }[e.verdict]} ${e.verdict === 'works' ? '' : e.note}`);
     await pause(1050);
@@ -180,10 +183,16 @@ async function step(e, mine) {
 
 function center(p) { const w = $('wall'); w.scrollTo({ left: p.offsetLeft - w.clientWidth / 2 + p.offsetWidth / 2, behavior: calm ? 'auto' : 'smooth' }); }
 
-function setPhoto(btn, src, label) {
-  btn.replaceChildren(el('img', { src, alt: label, loading: 'lazy' }));
+async function setPhoto(btn, src, label) {
+  // Keep the old photo up until the new one is ready, so nothing flashes white.
+  const img = el('img', { src, alt: label });
+  btn.dataset.src = src;
+  if (!btn.firstChild) btn.append(img);
   btn.setAttribute('aria-label', `Enlarge: ${label}`);
   btn.onclick = () => { const d = $('big'); d.querySelector('img').src = src; d.querySelector('img').alt = label; d.querySelector('p').textContent = label; d.showModal(); };
+  if (img.parentNode) return;
+  await img.decode().catch(() => {});
+  if (btn.dataset.src === src) btn.replaceChildren(img);
 }
 
 function photo(shot, label) {

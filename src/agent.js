@@ -20,7 +20,8 @@ export function parseIssue(issue) {
   return project && complaint ? { number: issue.number, project, complaint } : null;
 }
 
-const plain = (s) => String(s).replace(/[<>]/g, (c) => ({ '<': '&lt;', '>': '&gt;' })[c]).replaceAll('@', '@\u200b').replaceAll('|', '\\|').replace(/\s+/g, ' ').trim();
+// Text from commits and from Claude: no pings, no markup. Code spans show < and > as they are.
+const plain = (s) => String(s).replace(/\s+/g, ' ').trim().split(/(`[^`]+`)/).map((part, i) => (i % 2 ? part : part.replace(/[<>]/g, (c) => ({ '<': '&lt;', '>': '&gt;' })[c]))).join('').replaceAll('@', '@\u200b').replaceAll('|', '\\|');
 const fence = (s, lang) => { const f = '`'.repeat(Math.max(3, ...[...s.matchAll(/`+/g)].map((m) => m[0].length + 1))); return `${f}${lang}\n${s.trimEnd()}\n${f}`; };
 const ICON = { works: '🟢 works', broken: '🔴 broken', skip: '⚪ can\'t tell' };
 

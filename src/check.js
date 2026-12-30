@@ -108,7 +108,7 @@ async function expectation(page, s, patience) {
   }
   if (s.expect === 'visible') {
     const ok = await locate(page, s.target).waitFor({ state: 'visible', timeout: patience }).then(() => true, () => false);
-    return ok ? null : `“${say(s.target)}” never appeared.`;
+    return ok ? null : s.target.css ? "What should be there isn't." : `“${say(s.target)}” never appeared.`;
   }
   if (s.expect === 'count') {
     const all = s.target.role ? page.getByRole(s.target.role, s.target.name ? { name: s.target.name } : {}) : s.target.text ? page.getByText(s.target.text) : s.target.label ? page.getByLabel(s.target.label) : page.locator(s.target.css);

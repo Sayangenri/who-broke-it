@@ -55,8 +55,8 @@ test('an issue is answered once, and one failure does not stop the rest', async 
 
 test('text from commits cannot ping people or add markup to the reply', () => {
   const s = { short: 'abc1234', subject: 'hi @someone <img src=x> | cell' };
-  const out = report({ events: [{ type: 'open', suspects: [s, s] }, { type: 'check', summary: 'x' }, { type: 'verdict', index: 0, verdict: 'works' }, { type: 'proof', how: 'undo', note: 'n' }, { type: 'closed', status: 'solved', culprit: 1 }] });
-  assert.ok(out.startsWith(MARK)); assert.ok(!out.includes('@someone')); assert.ok(!out.includes('<img')); assert.ok(out.includes('\\| cell'));
+  const out = report({ events: [{ type: 'open', suspects: [s, s] }, { type: 'check', summary: 'x' }, { type: 'verdict', index: 0, verdict: 'works' }, { type: 'proof', how: 'undo', note: 'the `<ol>` list <b>' }, { type: 'closed', status: 'solved', culprit: 1 }] });
+  assert.ok(out.startsWith(MARK)); assert.ok(!out.includes('@someone')); assert.ok(!out.includes('<img')); assert.ok(out.includes('\\| cell')); assert.ok(out.includes('`<ol>` list &lt;b&gt;'));
 });
 
 test('daily limits hold, reset the next day and store no address', () => {

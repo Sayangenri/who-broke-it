@@ -1,8 +1,8 @@
 {
- "recorded": "2026-12-30T03:26:09.859Z",
+ "recorded": "2026-12-30T03:42:44.641Z",
  "events": [
   {
-   "at": 10,
+   "at": 7,
    "type": "open",
    "complaint": "Screen readers no longer understand the \"How it works\" steps on the home page. The steps used to be a proper list.",
    "suspects": [
@@ -351,7 +351,7 @@
    ]
   },
   {
-   "at": 908,
+   "at": 152,
    "type": "check",
    "summary": "Open the home page and check that the \"How it works\" section shows its steps in a real list whose list meaning isn't overridden by another role.",
    "steps": [
@@ -368,194 +368,194 @@
    ]
   },
   {
-   "at": 909,
+   "at": 153,
    "type": "testing",
    "index": 56,
    "why": "newest"
   },
   {
-   "at": 22385,
+   "at": 20505,
    "type": "verdict",
    "index": 56,
    "verdict": "broken",
-   "note": "“#how ol:not([role]), #how ul:not([role]), #how ol[role=list], #how ul[role=list], #how [role=list]” never appeared.",
+   "note": "What should be there isn't.",
    "shot": "v-01-e8ff4f8.jpg",
-   "ms": 21461
+   "ms": 20342
   },
   {
-   "at": 22394,
+   "at": 20554,
    "type": "testing",
    "index": 49,
    "why": "looking back"
   },
   {
-   "at": 30686,
+   "at": 28642,
    "type": "verdict",
    "index": 49,
    "verdict": "broken",
-   "note": "“#how ol:not([role]), #how ul:not([role]), #how ol[role=list], #how ul[role=list], #how [role=list]” never appeared.",
+   "note": "What should be there isn't.",
    "shot": "v-02-c18f16f.jpg",
-   "ms": 8174
+   "ms": 7972
   },
   {
-   "at": 30686,
+   "at": 28642,
    "type": "testing",
    "index": 42,
    "why": "looking back"
   },
   {
-   "at": 38622,
+   "at": 36624,
    "type": "verdict",
    "index": 42,
    "verdict": "broken",
-   "note": "“#how ol:not([role]), #how ul:not([role]), #how ol[role=list], #how ul[role=list], #how [role=list]” never appeared.",
+   "note": "What should be there isn't.",
    "shot": "v-03-6727769.jpg",
-   "ms": 7891
+   "ms": 7944
   },
   {
-   "at": 38622,
+   "at": 36624,
    "type": "testing",
    "index": 28,
    "why": "looking back"
   },
   {
-   "at": 46441,
+   "at": 44570,
    "type": "verdict",
    "index": 28,
    "verdict": "broken",
-   "note": "“#how ol:not([role]), #how ul:not([role]), #how ol[role=list], #how ul[role=list], #how [role=list]” never appeared.",
+   "note": "What should be there isn't.",
    "shot": "v-04-fbb116f.jpg",
-   "ms": 7775
+   "ms": 7890
   },
   {
-   "at": 46441,
+   "at": 44570,
    "type": "testing",
    "index": 0,
    "why": "looking back"
   },
   {
-   "at": 50472,
+   "at": 48297,
    "type": "verdict",
    "index": 0,
    "verdict": "skip",
    "note": "This version doesn't start.",
    "shot": null,
-   "ms": 3993
+   "ms": 3693
   },
   {
-   "at": 50473,
+   "at": 48298,
    "type": "testing",
    "index": 14,
    "why": "closing the gap"
   },
   {
-   "at": 64315,
+   "at": 62579,
    "type": "verdict",
    "index": 14,
    "verdict": "works",
    "note": "Everything behaved as it should.",
    "shot": "v-06-db91d69.jpg",
-   "ms": 13806
+   "ms": 14248
   },
   {
-   "at": 64315,
+   "at": 62579,
    "type": "narrow",
    "good": 14,
    "bad": 28
   },
   {
-   "at": 64315,
+   "at": 62579,
    "type": "testing",
    "index": 21,
    "why": "halfway"
   },
   {
-   "at": 69389,
+   "at": 67694,
    "type": "verdict",
    "index": 21,
    "verdict": "works",
    "note": "Everything behaved as it should.",
    "shot": "v-07-94a5d8f.jpg",
-   "ms": 5024
+   "ms": 5057
   },
   {
-   "at": 69389,
+   "at": 67694,
    "type": "narrow",
    "good": 21,
    "bad": 28
   },
   {
-   "at": 69389,
+   "at": 67694,
    "type": "testing",
    "index": 24,
    "why": "halfway"
   },
   {
-   "at": 74822,
+   "at": 72818,
    "type": "verdict",
    "index": 24,
    "verdict": "works",
    "note": "Everything behaved as it should.",
    "shot": "v-08-33a474c.jpg",
-   "ms": 5408
+   "ms": 5101
   },
   {
-   "at": 74822,
+   "at": 72818,
    "type": "narrow",
    "good": 24,
    "bad": 28
   },
   {
-   "at": 74822,
+   "at": 72818,
    "type": "testing",
    "index": 26,
    "why": "halfway"
   },
   {
-   "at": 82612,
+   "at": 80622,
    "type": "verdict",
    "index": 26,
    "verdict": "broken",
-   "note": "“#how ol:not([role]), #how ul:not([role]), #how ol[role=list], #how ul[role=list], #how [role=list]” never appeared.",
+   "note": "What should be there isn't.",
    "shot": "v-09-43a6c17.jpg",
-   "ms": 7766
+   "ms": 7782
   },
   {
-   "at": 82612,
+   "at": 80623,
    "type": "narrow",
    "good": 24,
    "bad": 26
   },
   {
-   "at": 82612,
+   "at": 80623,
    "type": "testing",
    "index": 25,
    "why": "halfway"
   },
   {
-   "at": 87811,
+   "at": 85917,
    "type": "verdict",
    "index": 25,
    "verdict": "works",
    "note": "Everything behaved as it should.",
    "shot": "v-10-6cce0a1.jpg",
-   "ms": 5171
+   "ms": 5262
   },
   {
-   "at": 87811,
+   "at": 85918,
    "type": "narrow",
    "good": 25,
    "bad": 26
   },
   {
-   "at": 87811,
+   "at": 85918,
    "type": "culprit",
    "index": 26,
    "before": "v-10-6cce0a1.jpg",
    "after": "v-09-43a6c17.jpg"
   },
   {
-   "at": 87817,
+   "at": 85924,
    "type": "reason",
    "why": "The new \"How it works\" guide still looks like a numbered list in the code, but it tells screen readers to treat it as a set of tabs instead. That label replaces the list meaning, so the steps are no longer announced as a proper list.",
    "lines": [
@@ -564,18 +564,18 @@
    ]
   },
   {
-   "at": 106652,
+   "at": 100933,
    "type": "proof",
    "how": "repair",
    "note": "Later work depends on this change, so I couldn't take it out whole. I repaired the guilty lines in today's version instead, and the bug went away.",
-   "summary": "The new steps list was given tab roles that override its list semantics, so this removes them, marks the active step with `aria-current=\"step\"`, and keeps the mobile description from being counted as a list item (not tested with a screen reader).",
-   "patch": "diff --git a/app/components/HowToPlay.tsx b/app/components/HowToPlay.tsx\nindex f93d97c..fc9d9e4 100644\n--- a/app/components/HowToPlay.tsx\n+++ b/app/components/HowToPlay.tsx\n@@ -82,3 +82,3 @@ export function HowToPlay(props: Props) {\n         {/* steps */}\n-        <ol className=\"order-1 lg:order-2 grid grid-cols-4 lg:grid-cols-1 gap-2 lg:gap-2.5\" role=\"tablist\" aria-label=\"Steps\">\n+        <ol className=\"order-1 lg:order-2 grid grid-cols-4 lg:grid-cols-1 gap-2 lg:gap-2.5\" aria-label=\"Steps\">\n           {STEPS.map((s, i) => {\n@@ -88,4 +88,3 @@ export function HowToPlay(props: Props) {\n                 <button\n-                  role=\"tab\"\n-                  aria-selected={on}\n+                  aria-current={on ? \"step\" : undefined}\n                   onClick={() => setStep(i)}\n@@ -115,5 +114,7 @@ export function HowToPlay(props: Props) {\n           })}\n-          <p className=\"col-span-4 lg:hidden text-sm text-ink-300 leading-relaxed px-1 pt-1\" aria-live=\"polite\">\n-            {STEPS[step].body}\n-          </p>\n+          <li role=\"presentation\" className=\"col-span-4 lg:hidden\">\n+            <p className=\"text-sm text-ink-300 leading-relaxed px-1 pt-1\" aria-live=\"polite\">\n+              {STEPS[step].body}\n+            </p>\n+          </li>\n         </ol>\n",
+   "summary": "The `role=\"tablist\"` on the `<ol>` replaced its list semantics, so I removed it and swapped the buttons' tab attributes for `aria-current=\"step\"`, which keeps the active step announced (not tested with a screen reader).",
+   "patch": "diff --git a/app/components/HowToPlay.tsx b/app/components/HowToPlay.tsx\nindex f93d97c..5b2ef4d 100644\n--- a/app/components/HowToPlay.tsx\n+++ b/app/components/HowToPlay.tsx\n@@ -82,3 +82,3 @@ export function HowToPlay(props: Props) {\n         {/* steps */}\n-        <ol className=\"order-1 lg:order-2 grid grid-cols-4 lg:grid-cols-1 gap-2 lg:gap-2.5\" role=\"tablist\" aria-label=\"Steps\">\n+        <ol className=\"order-1 lg:order-2 grid grid-cols-4 lg:grid-cols-1 gap-2 lg:gap-2.5\" aria-label=\"Steps\">\n           {STEPS.map((s, i) => {\n@@ -88,4 +88,3 @@ export function HowToPlay(props: Props) {\n                 <button\n-                  role=\"tab\"\n-                  aria-selected={on}\n+                  aria-current={on ? \"step\" : undefined}\n                   onClick={() => setStep(i)}\n",
    "verdict": "works",
    "shot": "proof-repair-1.jpg",
-   "ms": 5622
+   "ms": 5242
   },
   {
-   "at": 106653,
+   "at": 100933,
    "type": "closed",
    "status": "solved",
    "culprit": 26,
