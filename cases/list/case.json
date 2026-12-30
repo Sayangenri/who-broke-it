@@ -1,0 +1,64 @@
+{
+  "title": "The list that forgets",
+  "where": "A family shopping list",
+  "complaint": "I add things to the shopping list, but when I open the page again they're gone.",
+  "bundle": "history.bundle",
+  "app": {
+    "kind": "static"
+  },
+  "viewport": {
+    "width": 420,
+    "height": 480
+  },
+  "check": {
+    "summary": "Add an item to the shopping list, reload the page, and the item should still be listed.",
+    "steps": [
+      {
+        "do": "open",
+        "path": "/"
+      },
+      {
+        "do": "fill",
+        "target": {
+          "label": "Add an item"
+        },
+        "text": "Zebra crackers"
+      },
+      {
+        "do": "click",
+        "target": {
+          "role": "button",
+          "name": "Add"
+        }
+      },
+      {
+        "expect": "visible",
+        "target": {
+          "text": "Zebra crackers"
+        }
+      },
+      {
+        "do": "wait",
+        "ms": 1000
+      },
+      {
+        "do": "reload"
+      },
+      {
+        "expect": "visible",
+        "target": {
+          "text": "Zebra crackers"
+        }
+      }
+    ]
+  },
+  "story": {
+    "reason": {
+      "why": "The app now saves your shopping list under a new name, but when the page opens it still appears to look under the old name. So the things you add are stored, but never found again.",
+      "lines": [
+        "localStorage.setItem('groceries', JSON.stringify(groceries));"
+      ]
+    }
+  },
+  "patienceMs": 900
+}

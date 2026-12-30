@@ -1,0 +1,586 @@
+{
+ "recorded": "2026-12-30T03:26:09.859Z",
+ "events": [
+  {
+   "at": 10,
+   "type": "open",
+   "complaint": "Screen readers no longer understand the \"How it works\" steps on the home page. The steps used to be a proper list.",
+   "suspects": [
+    {
+     "index": 0,
+     "short": "0def487",
+     "subject": "Add TypeScript SDK package with generated program interface",
+     "date": "2026-12-19T21:38:51+05:30"
+    },
+    {
+     "index": 1,
+     "short": "316c6d4",
+     "subject": "Add SDK account decoding, scoring and address helpers",
+     "date": "2026-12-19T21:41:50+05:30"
+    },
+    {
+     "index": 2,
+     "short": "1c54afc",
+     "subject": "Add SDK client and automatic game driver",
+     "date": "2026-12-19T21:44:43+05:30"
+    },
+    {
+     "index": 3,
+     "short": "d79feb7",
+     "subject": "Scaffold the Next.js frontend",
+     "date": "2026-12-19T21:53:16+05:30"
+    },
+    {
+     "index": 4,
+     "short": "6b7bcb7",
+     "subject": "Add theme and root layout",
+     "date": "2026-12-19T21:55:20+05:30"
+    },
+    {
+     "index": 5,
+     "short": "3897819",
+     "subject": "Add frontend storage, providers, game flows and hooks",
+     "date": "2026-12-19T21:57:42+05:30"
+    },
+    {
+     "index": 6,
+     "short": "d095d00",
+     "subject": "Add card, table, market board and action bar components",
+     "date": "2026-12-19T22:00:13+05:30"
+    },
+    {
+     "index": 7,
+     "short": "eb26c0b",
+     "subject": "Add activity feed, status panel and showdown reveal",
+     "date": "2026-12-19T22:02:17+05:30"
+    },
+    {
+     "index": 8,
+     "short": "5fa77ab",
+     "subject": "Add header, lobby and table screens with their pages",
+     "date": "2026-12-19T22:04:35+05:30"
+    },
+    {
+     "index": 9,
+     "short": "a27549b",
+     "subject": "Add stake, chip and leaderboard helpers to the client library",
+     "date": "2026-12-20T09:18:37+05:30"
+    },
+    {
+     "index": 10,
+     "short": "9b499f2",
+     "subject": "Restyle the app with new fonts, colours and asset logos",
+     "date": "2026-12-20T09:18:37+05:30"
+    },
+    {
+     "index": 11,
+     "short": "1e33e00",
+     "subject": "Add an account picker and rework the header menu",
+     "date": "2026-12-20T09:18:37+05:30"
+    },
+    {
+     "index": 12,
+     "short": "80148b7",
+     "subject": "Restructure the lobby and table screens around a next-step banner",
+     "date": "2026-12-20T09:18:37+05:30"
+    },
+    {
+     "index": 13,
+     "short": "cf7342a",
+     "subject": "Add encrypted key storage and a roster for computer players",
+     "date": "2026-12-20T10:37:12+05:30"
+    },
+    {
+     "index": 14,
+     "short": "db91d69",
+     "subject": "Add server routes that seat and drive computer players",
+     "date": "2026-12-20T10:40:13+05:30"
+    },
+    {
+     "index": 15,
+     "short": "c2f457c",
+     "subject": "Give every seat the same avatar style and trim the lobby modes",
+     "date": "2026-12-20T10:42:44+05:30"
+    },
+    {
+     "index": 16,
+     "short": "5758557",
+     "subject": "Introduce a dark theme with glass surfaces and gradient controls",
+     "date": "2026-12-20T11:07:13+05:30"
+    },
+    {
+     "index": 17,
+     "short": "4313c00",
+     "subject": "Redesign the playing cards with gradients, full names and a card chip",
+     "date": "2026-12-20T11:10:06+05:30"
+    },
+    {
+     "index": 18,
+     "short": "69aba08",
+     "subject": "Add a landing hero with a fanned card showcase and a price ticker",
+     "date": "2026-12-20T11:12:49+05:30"
+    },
+    {
+     "index": 19,
+     "short": "78c08db",
+     "subject": "Restyle the header, account menu and sign-in dialog",
+     "date": "2026-12-20T11:15:20+05:30"
+    },
+    {
+     "index": 20,
+     "short": "1d6643e",
+     "subject": "Restyle the table, seats, betting controls and results",
+     "date": "2026-12-20T11:18:19+05:30"
+    },
+    {
+     "index": 21,
+     "short": "94a5d8f",
+     "subject": "Restyle the activity feed, price board and leaderboard",
+     "date": "2026-12-20T11:20:46+05:30"
+    },
+    {
+     "index": 22,
+     "short": "31be102",
+     "subject": "Add a new logo with site icons, a share image, a footer and a not-found page",
+     "date": "2026-12-20T13:28:58+05:30"
+    },
+    {
+     "index": 23,
+     "short": "9f4e1e0",
+     "subject": "Switch to a black and green theme with new typefaces",
+     "date": "2026-12-20T13:31:15+05:30"
+    },
+    {
+     "index": 24,
+     "short": "33a474c",
+     "subject": "Restyle the token cards, table and showdown for the new theme",
+     "date": "2026-12-20T13:33:50+05:30"
+    },
+    {
+     "index": 25,
+     "short": "6cce0a1",
+     "subject": "Put the new logo in the header and sign-in dialog",
+     "date": "2026-12-20T13:36:21+05:30"
+    },
+    {
+     "index": 26,
+     "short": "43a6c17",
+     "subject": "Rework the landing hero and add an animated four-step guide",
+     "date": "2026-12-20T13:38:52+05:30"
+    },
+    {
+     "index": 27,
+     "short": "679f799",
+     "subject": "Let players start the same game again in one click",
+     "date": "2026-12-20T13:41:38+05:30"
+    },
+    {
+     "index": 28,
+     "short": "fbb116f",
+     "subject": "Drop the session key note from the action bar and let bet amounts wrap",
+     "date": "2026-12-20T23:03:31+05:30"
+    },
+    {
+     "index": 29,
+     "short": "f20549a",
+     "subject": "Redesign the poker table with icon avatars, fanned cards and a pot pill",
+     "date": "2026-12-20T23:05:45+05:30"
+    },
+    {
+     "index": 30,
+     "short": "e55ad56",
+     "subject": "Simplify the site wording and stop the page bouncing past the top",
+     "date": "2026-12-21T08:34:23+05:30"
+    },
+    {
+     "index": 31,
+     "short": "bf0d813",
+     "subject": "Cover players' fees from a server-held sponsor account",
+     "date": "2026-12-21T08:36:59+05:30"
+    },
+    {
+     "index": 32,
+     "short": "21dc858",
+     "subject": "Fit the live hand to one screen with a scrolling activity feed beside the actions",
+     "date": "2026-12-21T08:39:04+05:30"
+    },
+    {
+     "index": 33,
+     "short": "7a4efde",
+     "subject": "Add a game rules page",
+     "date": "2026-12-21T08:41:56+05:30"
+    },
+    {
+     "index": 34,
+     "short": "d517259",
+     "subject": "Add a live analytics page with separate live and test views",
+     "date": "2026-12-21T08:44:47+05:30"
+    },
+    {
+     "index": 35,
+     "short": "ef13af6",
+     "subject": "Take a 3% house fee on USDC pots and collect it with the first claim",
+     "date": "2026-12-21T10:24:19+05:30"
+    },
+    {
+     "index": 36,
+     "short": "ebbbe44",
+     "subject": "Add a highlighted house revenue section to analytics and show the fee in the rules, lobby and payout",
+     "date": "2026-12-21T10:29:01+05:30"
+    },
+    {
+     "index": 37,
+     "short": "a09fbc9",
+     "subject": "Add a release build flag that only allows USDC tables",
+     "date": "2026-12-21T20:54:14+05:30"
+    },
+    {
+     "index": 38,
+     "short": "90da0a9",
+     "subject": "Let the SDK choose its server endpoints from settings",
+     "date": "2026-12-21T20:56:25+05:30"
+    },
+    {
+     "index": 39,
+     "short": "0b83de2",
+     "subject": "Make the app follow the configured environment and label AI seats in live play",
+     "date": "2026-12-21T20:59:07+05:30"
+    },
+    {
+     "index": 40,
+     "short": "aba0168",
+     "subject": "Show live analytics for the production deployment with the same reader as the test one",
+     "date": "2026-12-21T21:01:43+05:30"
+    },
+    {
+     "index": 41,
+     "short": "af0e246",
+     "subject": "Add section links on phones and fix the starting balance check",
+     "date": "2026-12-22T04:27:45+05:30"
+    },
+    {
+     "index": 42,
+     "short": "6727769",
+     "subject": "Use the new domain for link previews and give each page its own address and title",
+     "date": "2026-12-22T04:30:15+05:30"
+    },
+    {
+     "index": 43,
+     "short": "c402df9",
+     "subject": "Open analytics on the production view first and tidy the volume tile on phones",
+     "date": "2026-12-22T04:32:35+05:30"
+    },
+    {
+     "index": 44,
+     "short": "4f1d186",
+     "subject": "Show the house players by name on the analytics leaderboard and recent tables",
+     "date": "2026-12-22T08:57:30+05:30"
+    },
+    {
+     "index": 45,
+     "short": "d823891",
+     "subject": "Make the production build real-money only",
+     "date": "2026-12-22T09:28:14+05:30"
+    },
+    {
+     "index": 46,
+     "short": "639ce4c",
+     "subject": "Seat Marcus, Priya and Leo at production tables",
+     "date": "2026-12-22T09:30:44+05:30"
+    },
+    {
+     "index": 47,
+     "short": "add7807",
+     "subject": "Read balances straight from the account and give each environment its own connection settings",
+     "date": "2026-12-22T10:30:12+05:30"
+    },
+    {
+     "index": 48,
+     "short": "c7da1bf",
+     "subject": "Run Practice and paid games in separate environments",
+     "date": "2026-12-22T10:32:42+05:30"
+    },
+    {
+     "index": 49,
+     "short": "c18f16f",
+     "subject": "Keep separate server keys per environment and require it on every request",
+     "date": "2026-12-22T10:35:02+05:30"
+    },
+    {
+     "index": 50,
+     "short": "b067fcc",
+     "subject": "Turn the lobby into a room of live tables",
+     "date": "2026-12-22T10:37:43+05:30"
+    },
+    {
+     "index": 51,
+     "short": "0c98912",
+     "subject": "Check whether a slow transaction landed before reporting it expired",
+     "date": "2026-12-22T10:58:58+05:30"
+    },
+    {
+     "index": 52,
+     "short": "f81e300",
+     "subject": "Keep the session key even when its confirmation is lost",
+     "date": "2026-12-22T11:05:14+05:30"
+    },
+    {
+     "index": 53,
+     "short": "7a96a3a",
+     "subject": "Start full tables in one round and keep the fee warning off the table page",
+     "date": "2026-12-22T11:17:21+05:30"
+    },
+    {
+     "index": 54,
+     "short": "a0a2373",
+     "subject": "Keep three free Practice tables open for anyone to join",
+     "date": "2026-12-22T11:39:23+05:30"
+    },
+    {
+     "index": 55,
+     "short": "345e45d",
+     "subject": "Give the site a full footer with links and the X account",
+     "date": "2026-12-22T12:05:10+05:30"
+    },
+    {
+     "index": 56,
+     "short": "e8ff4f8",
+     "subject": "Drop the low-balance warnings from the header and start panel",
+     "date": "2026-12-22T15:25:28+05:30"
+    }
+   ]
+  },
+  {
+   "at": 908,
+   "type": "check",
+   "summary": "Open the home page and check that the \"How it works\" section shows its steps in a real list whose list meaning isn't overridden by another role.",
+   "steps": [
+    {
+     "do": "open",
+     "path": "/"
+    },
+    {
+     "expect": "visible",
+     "target": {
+      "css": "#how ol:not([role]), #how ul:not([role]), #how ol[role=list], #how ul[role=list], #how [role=list]"
+     }
+    }
+   ]
+  },
+  {
+   "at": 909,
+   "type": "testing",
+   "index": 56,
+   "why": "newest"
+  },
+  {
+   "at": 22385,
+   "type": "verdict",
+   "index": 56,
+   "verdict": "broken",
+   "note": "“#how ol:not([role]), #how ul:not([role]), #how ol[role=list], #how ul[role=list], #how [role=list]” never appeared.",
+   "shot": "v-01-e8ff4f8.jpg",
+   "ms": 21461
+  },
+  {
+   "at": 22394,
+   "type": "testing",
+   "index": 49,
+   "why": "looking back"
+  },
+  {
+   "at": 30686,
+   "type": "verdict",
+   "index": 49,
+   "verdict": "broken",
+   "note": "“#how ol:not([role]), #how ul:not([role]), #how ol[role=list], #how ul[role=list], #how [role=list]” never appeared.",
+   "shot": "v-02-c18f16f.jpg",
+   "ms": 8174
+  },
+  {
+   "at": 30686,
+   "type": "testing",
+   "index": 42,
+   "why": "looking back"
+  },
+  {
+   "at": 38622,
+   "type": "verdict",
+   "index": 42,
+   "verdict": "broken",
+   "note": "“#how ol:not([role]), #how ul:not([role]), #how ol[role=list], #how ul[role=list], #how [role=list]” never appeared.",
+   "shot": "v-03-6727769.jpg",
+   "ms": 7891
+  },
+  {
+   "at": 38622,
+   "type": "testing",
+   "index": 28,
+   "why": "looking back"
+  },
+  {
+   "at": 46441,
+   "type": "verdict",
+   "index": 28,
+   "verdict": "broken",
+   "note": "“#how ol:not([role]), #how ul:not([role]), #how ol[role=list], #how ul[role=list], #how [role=list]” never appeared.",
+   "shot": "v-04-fbb116f.jpg",
+   "ms": 7775
+  },
+  {
+   "at": 46441,
+   "type": "testing",
+   "index": 0,
+   "why": "looking back"
+  },
+  {
+   "at": 50472,
+   "type": "verdict",
+   "index": 0,
+   "verdict": "skip",
+   "note": "This version doesn't start.",
+   "shot": null,
+   "ms": 3993
+  },
+  {
+   "at": 50473,
+   "type": "testing",
+   "index": 14,
+   "why": "closing the gap"
+  },
+  {
+   "at": 64315,
+   "type": "verdict",
+   "index": 14,
+   "verdict": "works",
+   "note": "Everything behaved as it should.",
+   "shot": "v-06-db91d69.jpg",
+   "ms": 13806
+  },
+  {
+   "at": 64315,
+   "type": "narrow",
+   "good": 14,
+   "bad": 28
+  },
+  {
+   "at": 64315,
+   "type": "testing",
+   "index": 21,
+   "why": "halfway"
+  },
+  {
+   "at": 69389,
+   "type": "verdict",
+   "index": 21,
+   "verdict": "works",
+   "note": "Everything behaved as it should.",
+   "shot": "v-07-94a5d8f.jpg",
+   "ms": 5024
+  },
+  {
+   "at": 69389,
+   "type": "narrow",
+   "good": 21,
+   "bad": 28
+  },
+  {
+   "at": 69389,
+   "type": "testing",
+   "index": 24,
+   "why": "halfway"
+  },
+  {
+   "at": 74822,
+   "type": "verdict",
+   "index": 24,
+   "verdict": "works",
+   "note": "Everything behaved as it should.",
+   "shot": "v-08-33a474c.jpg",
+   "ms": 5408
+  },
+  {
+   "at": 74822,
+   "type": "narrow",
+   "good": 24,
+   "bad": 28
+  },
+  {
+   "at": 74822,
+   "type": "testing",
+   "index": 26,
+   "why": "halfway"
+  },
+  {
+   "at": 82612,
+   "type": "verdict",
+   "index": 26,
+   "verdict": "broken",
+   "note": "“#how ol:not([role]), #how ul:not([role]), #how ol[role=list], #how ul[role=list], #how [role=list]” never appeared.",
+   "shot": "v-09-43a6c17.jpg",
+   "ms": 7766
+  },
+  {
+   "at": 82612,
+   "type": "narrow",
+   "good": 24,
+   "bad": 26
+  },
+  {
+   "at": 82612,
+   "type": "testing",
+   "index": 25,
+   "why": "halfway"
+  },
+  {
+   "at": 87811,
+   "type": "verdict",
+   "index": 25,
+   "verdict": "works",
+   "note": "Everything behaved as it should.",
+   "shot": "v-10-6cce0a1.jpg",
+   "ms": 5171
+  },
+  {
+   "at": 87811,
+   "type": "narrow",
+   "good": 25,
+   "bad": 26
+  },
+  {
+   "at": 87811,
+   "type": "culprit",
+   "index": 26,
+   "before": "v-10-6cce0a1.jpg",
+   "after": "v-09-43a6c17.jpg"
+  },
+  {
+   "at": 87817,
+   "type": "reason",
+   "why": "The new \"How it works\" guide still looks like a numbered list in the code, but it tells screen readers to treat it as a set of tabs instead. That label replaces the list meaning, so the steps are no longer announced as a proper list.",
+   "lines": [
+    "<ol className=\"order-1 lg:order-2 grid grid-cols-4 lg:grid-cols-1 gap-2 lg:gap-2.5\" role=\"tablist\" aria-label=\"Steps\">",
+    "role=\"tab\""
+   ]
+  },
+  {
+   "at": 106652,
+   "type": "proof",
+   "how": "repair",
+   "note": "Later work depends on this change, so I couldn't take it out whole. I repaired the guilty lines in today's version instead, and the bug went away.",
+   "summary": "The new steps list was given tab roles that override its list semantics, so this removes them, marks the active step with `aria-current=\"step\"`, and keeps the mobile description from being counted as a list item (not tested with a screen reader).",
+   "patch": "diff --git a/app/components/HowToPlay.tsx b/app/components/HowToPlay.tsx\nindex f93d97c..fc9d9e4 100644\n--- a/app/components/HowToPlay.tsx\n+++ b/app/components/HowToPlay.tsx\n@@ -82,3 +82,3 @@ export function HowToPlay(props: Props) {\n         {/* steps */}\n-        <ol className=\"order-1 lg:order-2 grid grid-cols-4 lg:grid-cols-1 gap-2 lg:gap-2.5\" role=\"tablist\" aria-label=\"Steps\">\n+        <ol className=\"order-1 lg:order-2 grid grid-cols-4 lg:grid-cols-1 gap-2 lg:gap-2.5\" aria-label=\"Steps\">\n           {STEPS.map((s, i) => {\n@@ -88,4 +88,3 @@ export function HowToPlay(props: Props) {\n                 <button\n-                  role=\"tab\"\n-                  aria-selected={on}\n+                  aria-current={on ? \"step\" : undefined}\n                   onClick={() => setStep(i)}\n@@ -115,5 +114,7 @@ export function HowToPlay(props: Props) {\n           })}\n-          <p className=\"col-span-4 lg:hidden text-sm text-ink-300 leading-relaxed px-1 pt-1\" aria-live=\"polite\">\n-            {STEPS[step].body}\n-          </p>\n+          <li role=\"presentation\" className=\"col-span-4 lg:hidden\">\n+            <p className=\"text-sm text-ink-300 leading-relaxed px-1 pt-1\" aria-live=\"polite\">\n+              {STEPS[step].body}\n+            </p>\n+          </li>\n         </ol>\n",
+   "verdict": "works",
+   "shot": "proof-repair-1.jpg",
+   "ms": 5622
+  },
+  {
+   "at": 106653,
+   "type": "closed",
+   "status": "solved",
+   "culprit": 26,
+   "proof": "repair",
+   "tested": 10
+  }
+ ]
+}

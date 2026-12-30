@@ -1,0 +1,56 @@
+{
+  "title": "The button nobody can press",
+  "where": "A New Year party invitation",
+  "complaint": "Nobody can RSVP. You type your name, tap \"I'm coming\", and nothing happens.",
+  "bundle": "history.bundle",
+  "app": {
+    "kind": "static"
+  },
+  "viewport": {
+    "width": 420,
+    "height": 480
+  },
+  "check": {
+    "summary": "Enter only a name, as the reporter did, and tap \"I'm coming\"; a confirmation or message should appear in the status area instead of nothing happening.",
+    "steps": [
+      {
+        "do": "open",
+        "path": "/"
+      },
+      {
+        "do": "fill",
+        "target": {
+          "label": "Your name"
+        },
+        "text": "Asha"
+      },
+      {
+        "do": "click",
+        "target": {
+          "role": "button",
+          "name": "I'm coming"
+        }
+      },
+      {
+        "do": "wait",
+        "ms": 1500
+      },
+      {
+        "expect": "visible",
+        "target": {
+          "role": "status"
+        }
+      }
+    ]
+  },
+  "story": {
+    "reason": {
+      "why": "The snow layer was stretched to cover the whole screen and stay there, so it now sits like an invisible sheet of glass over the \"I'm coming\" button. Your tap lands on the snow instead of the button, so nothing happens.",
+      "lines": [
+        ".snow { position: fixed; inset: 0; background: radial-gradient(#fff 1.5px, transparent 2px) 0 0 / 38px 38px, radial-gradient(#ffffff99 1px, transparent 1.5px) 12px 20px / 26px 26px; }"
+      ]
+    }
+  },
+  "patienceMs": 900,
+  "look": "#rsvp"
+}

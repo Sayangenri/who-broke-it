@@ -1,0 +1,53 @@
+{
+  "title": "The overpriced cocoa",
+  "where": "Snowdrift Café's order page",
+  "complaint": "A customer ordered two hot cocoas and the total went crazy. It should be ₹300.",
+  "bundle": "history.bundle",
+  "app": {
+    "kind": "static"
+  },
+  "viewport": {
+    "width": 420,
+    "height": 480
+  },
+  "check": {
+    "summary": "Add hot cocoa twice and check that the order total reads ₹300.",
+    "steps": [
+      {
+        "do": "open",
+        "path": "/"
+      },
+      {
+        "do": "click",
+        "target": {
+          "role": "button",
+          "name": "Add hot cocoa"
+        }
+      },
+      {
+        "do": "click",
+        "target": {
+          "role": "button",
+          "name": "Add hot cocoa"
+        }
+      },
+      {
+        "expect": "text",
+        "target": {
+          "css": "p:has(strong), .total, #total"
+        },
+        "contains": "₹300"
+      }
+    ]
+  },
+  "story": {
+    "reason": {
+      "why": "The app now reads each price from the menu card on the page, where it is stored as text rather than a number. So adding two cocoas sticks the prices side by side (\"150\" and \"150\" become \"0150150\") instead of adding them up to ₹300.",
+      "lines": [
+        "return document.getElementById(id).dataset.price;"
+      ]
+    }
+  },
+  "patienceMs": 900,
+  "look": ".bill"
+}

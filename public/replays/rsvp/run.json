@@ -1,0 +1,343 @@
+{
+ "recorded": "2026-12-30T03:28:05.267Z",
+ "events": [
+  {
+   "at": 27,
+   "type": "open",
+   "complaint": "Nobody can RSVP. You type your name, tap \"I'm coming\", and nothing happens.",
+   "suspects": [
+    {
+     "index": 0,
+     "short": "616d8bd",
+     "subject": "Invitation page",
+     "date": "2026-12-01T09:00:00Z"
+    },
+    {
+     "index": 1,
+     "short": "da582de",
+     "subject": "Night-sky background",
+     "date": "2026-12-02T10:17:00Z"
+    },
+    {
+     "index": 2,
+     "short": "18446f5",
+     "subject": "Larger title",
+     "date": "2026-12-03T11:34:00Z"
+    },
+    {
+     "index": 3,
+     "short": "abe9e49",
+     "subject": "Lay out the form",
+     "date": "2026-12-04T12:51:00Z"
+    },
+    {
+     "index": 4,
+     "short": "18e5ae9",
+     "subject": "Style the button",
+     "date": "2026-12-05T13:08:00Z"
+    },
+    {
+     "index": 5,
+     "short": "cabcacc",
+     "subject": "Add falling snow behind the title",
+     "date": "2026-12-06T14:25:00Z"
+    },
+    {
+     "index": 6,
+     "short": "793519e",
+     "subject": "Ask for a name before saying yes",
+     "date": "2026-12-07T15:42:00Z"
+    },
+    {
+     "index": 7,
+     "short": "c191993",
+     "subject": "Add the address",
+     "date": "2026-12-08T16:59:00Z"
+    },
+    {
+     "index": 8,
+     "short": "ff57686",
+     "subject": "Bigger reply text",
+     "date": "2026-12-09T09:16:00Z"
+    },
+    {
+     "index": 9,
+     "short": "f3e5290",
+     "subject": "Song request field",
+     "date": "2026-12-10T10:33:00Z"
+    },
+    {
+     "index": 10,
+     "short": "8ec9c4c",
+     "subject": "Let the snow fall over the whole page",
+     "date": "2026-12-11T11:50:00Z"
+    },
+    {
+     "index": 11,
+     "short": "99c6fb0",
+     "subject": "Mention the song in the reply",
+     "date": "2026-12-12T12:07:00Z"
+    },
+    {
+     "index": 12,
+     "short": "5c16178",
+     "subject": "Button changes colour on hover",
+     "date": "2026-12-13T13:24:00Z"
+    },
+    {
+     "index": 13,
+     "short": "a1f1fdd",
+     "subject": "Move the date above the title",
+     "date": "2026-12-14T14:41:00Z"
+    },
+    {
+     "index": 14,
+     "short": "af9fd9d",
+     "subject": "Gold date",
+     "date": "2026-12-15T15:58:00Z"
+    },
+    {
+     "index": 15,
+     "short": "3b832f9",
+     "subject": "Stop the button sending twice",
+     "date": "2026-12-16T16:15:00Z"
+    },
+    {
+     "index": 16,
+     "short": "1c1b9ad",
+     "subject": "Wider fields on tablets",
+     "date": "2026-12-17T09:32:00Z"
+    },
+    {
+     "index": 17,
+     "short": "732515a",
+     "subject": "Remember to say it is free",
+     "date": "2026-12-18T10:49:00Z"
+    },
+    {
+     "index": 18,
+     "short": "f0ddc62",
+     "subject": "Autocomplete off for the song",
+     "date": "2026-12-19T11:06:00Z"
+    },
+    {
+     "index": 19,
+     "short": "669b9e4",
+     "subject": "Clearer focus ring",
+     "date": "2026-12-20T12:23:00Z"
+    }
+   ]
+  },
+  {
+   "at": 365,
+   "type": "check",
+   "summary": "Enter only a name, as the reporter did, and tap \"I'm coming\"; a confirmation or message should appear in the status area instead of nothing happening.",
+   "steps": [
+    {
+     "do": "open",
+     "path": "/"
+    },
+    {
+     "do": "fill",
+     "target": {
+      "label": "Your name"
+     },
+     "text": "Asha"
+    },
+    {
+     "do": "click",
+     "target": {
+      "role": "button",
+      "name": "I'm coming"
+     }
+    },
+    {
+     "do": "wait",
+     "ms": 1500
+    },
+    {
+     "expect": "visible",
+     "target": {
+      "role": "status"
+     }
+    }
+   ]
+  },
+  {
+   "at": 365,
+   "type": "testing",
+   "index": 19,
+   "why": "newest"
+  },
+  {
+   "at": 2186,
+   "type": "verdict",
+   "index": 19,
+   "verdict": "broken",
+   "note": "“I'm coming” is there, but something invisible is covering it.",
+   "shot": "v-01-669b9e4.jpg",
+   "ms": 1780
+  },
+  {
+   "at": 2187,
+   "type": "testing",
+   "index": 17,
+   "why": "looking back"
+  },
+  {
+   "at": 3793,
+   "type": "verdict",
+   "index": 17,
+   "verdict": "broken",
+   "note": "“I'm coming” is there, but something invisible is covering it.",
+   "shot": "v-02-732515a.jpg",
+   "ms": 1573
+  },
+  {
+   "at": 3793,
+   "type": "testing",
+   "index": 15,
+   "why": "looking back"
+  },
+  {
+   "at": 5394,
+   "type": "verdict",
+   "index": 15,
+   "verdict": "broken",
+   "note": "“I'm coming” is there, but something invisible is covering it.",
+   "shot": "v-03-3b832f9.jpg",
+   "ms": 1567
+  },
+  {
+   "at": 5394,
+   "type": "testing",
+   "index": 11,
+   "why": "looking back"
+  },
+  {
+   "at": 6994,
+   "type": "verdict",
+   "index": 11,
+   "verdict": "broken",
+   "note": "“I'm coming” is there, but something invisible is covering it.",
+   "shot": "v-04-99c6fb0.jpg",
+   "ms": 1564
+  },
+  {
+   "at": 6994,
+   "type": "testing",
+   "index": 3,
+   "why": "looking back"
+  },
+  {
+   "at": 9227,
+   "type": "verdict",
+   "index": 3,
+   "verdict": "works",
+   "note": "Everything behaved as it should.",
+   "shot": "v-05-abe9e49.jpg",
+   "ms": 2199
+  },
+  {
+   "at": 9228,
+   "type": "narrow",
+   "good": 3,
+   "bad": 11
+  },
+  {
+   "at": 9228,
+   "type": "testing",
+   "index": 7,
+   "why": "halfway"
+  },
+  {
+   "at": 11459,
+   "type": "verdict",
+   "index": 7,
+   "verdict": "works",
+   "note": "Everything behaved as it should.",
+   "shot": "v-06-c191993.jpg",
+   "ms": 2197
+  },
+  {
+   "at": 11459,
+   "type": "narrow",
+   "good": 7,
+   "bad": 11
+  },
+  {
+   "at": 11459,
+   "type": "testing",
+   "index": 9,
+   "why": "halfway"
+  },
+  {
+   "at": 13694,
+   "type": "verdict",
+   "index": 9,
+   "verdict": "works",
+   "note": "Everything behaved as it should.",
+   "shot": "v-07-f3e5290.jpg",
+   "ms": 2203
+  },
+  {
+   "at": 13694,
+   "type": "narrow",
+   "good": 9,
+   "bad": 11
+  },
+  {
+   "at": 13694,
+   "type": "testing",
+   "index": 10,
+   "why": "halfway"
+  },
+  {
+   "at": 15312,
+   "type": "verdict",
+   "index": 10,
+   "verdict": "broken",
+   "note": "“I'm coming” is there, but something invisible is covering it.",
+   "shot": "v-08-8ec9c4c.jpg",
+   "ms": 1584
+  },
+  {
+   "at": 15312,
+   "type": "narrow",
+   "good": 9,
+   "bad": 10
+  },
+  {
+   "at": 15312,
+   "type": "culprit",
+   "index": 10,
+   "before": "v-07-f3e5290.jpg",
+   "after": "v-08-8ec9c4c.jpg"
+  },
+  {
+   "at": 15337,
+   "type": "reason",
+   "why": "The snow layer was stretched to cover the whole screen and stay there, so it now sits like an invisible sheet of glass over the \"I'm coming\" button. Your tap lands on the snow instead of the button, so nothing happens.",
+   "lines": [
+    ".snow { position: fixed; inset: 0; background: radial-gradient(#fff 1.5px, transparent 2px) 0 0 / 38px 38px, radial-gradient(#ffffff99 1px, transparent 1.5px) 12px 20px / 26px 26px; }"
+   ]
+  },
+  {
+   "at": 17585,
+   "type": "proof",
+   "how": "undo",
+   "note": "I took this one change out of today's version, and the bug went away.",
+   "verdict": "works",
+   "shot": "proof-undo.jpg",
+   "ms": 2203
+  },
+  {
+   "at": 17585,
+   "type": "closed",
+   "status": "solved",
+   "culprit": 10,
+   "proof": "undo",
+   "tested": 8
+  }
+ ]
+}

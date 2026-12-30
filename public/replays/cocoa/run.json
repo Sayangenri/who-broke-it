@@ -1,0 +1,304 @@
+{
+ "recorded": "2026-12-30T03:27:57.295Z",
+ "events": [
+  {
+   "at": 27,
+   "type": "open",
+   "complaint": "A customer ordered two hot cocoas and the total went crazy. It should be ₹300.",
+   "suspects": [
+    {
+     "index": 0,
+     "short": "a710e67",
+     "subject": "First version of the café menu",
+     "date": "2026-12-01T09:00:00Z"
+    },
+    {
+     "index": 1,
+     "short": "1047bdf",
+     "subject": "Warm up the colours",
+     "date": "2026-12-02T10:17:00Z"
+    },
+    {
+     "index": 2,
+     "short": "e7897f1",
+     "subject": "Put a tagline under the name",
+     "date": "2026-12-03T11:34:00Z"
+    },
+    {
+     "index": 3,
+     "short": "e4449f1",
+     "subject": "Bigger headings",
+     "date": "2026-12-04T12:51:00Z"
+    },
+    {
+     "index": 4,
+     "short": "276285e",
+     "subject": "Round the corners of the menu cards",
+     "date": "2026-12-05T13:08:00Z"
+    },
+    {
+     "index": 5,
+     "short": "09d5568",
+     "subject": "Add a plum cake to the menu",
+     "date": "2026-12-06T14:25:00Z"
+    },
+    {
+     "index": 6,
+     "short": "c318ad5",
+     "subject": "Lay cards out with the price on the right",
+     "date": "2026-12-07T15:42:00Z"
+    },
+    {
+     "index": 7,
+     "short": "34c5052",
+     "subject": "Nicer buttons",
+     "date": "2026-12-08T16:59:00Z"
+    },
+    {
+     "index": 8,
+     "short": "0246813",
+     "subject": "Say something when the order is empty",
+     "date": "2026-12-09T09:16:00Z"
+    },
+    {
+     "index": 9,
+     "short": "a0bc378",
+     "subject": "Make the bill stand out",
+     "date": "2026-12-10T10:33:00Z"
+    },
+    {
+     "index": 10,
+     "short": "75f6a03",
+     "subject": "Shorter button labels on small screens",
+     "date": "2026-12-11T11:50:00Z"
+    },
+    {
+     "index": 11,
+     "short": "3ce9bac",
+     "subject": "Mention that the coffee is South Indian style",
+     "date": "2026-12-12T12:07:00Z"
+    },
+    {
+     "index": 12,
+     "short": "833c4ed",
+     "subject": "Show the note under an item",
+     "date": "2026-12-13T13:24:00Z"
+    },
+    {
+     "index": 13,
+     "short": "f0e6739",
+     "subject": "Read prices from the menu cards, so staff can change them on the page",
+     "date": "2026-12-14T14:41:00Z"
+    },
+    {
+     "index": 14,
+     "short": "d4783e4",
+     "subject": "Add masala chai",
+     "date": "2026-12-15T15:58:00Z"
+    },
+    {
+     "index": 15,
+     "short": "2975c1b",
+     "subject": "Highlight a button while it is pressed",
+     "date": "2026-12-16T16:15:00Z"
+    },
+    {
+     "index": 16,
+     "short": "7dbd38d",
+     "subject": "Number the order lines",
+     "date": "2026-12-17T09:32:00Z"
+    },
+    {
+     "index": 17,
+     "short": "01fa99d",
+     "subject": "Opening hours in the footer",
+     "date": "2026-12-18T10:49:00Z"
+    },
+    {
+     "index": 18,
+     "short": "25c7e1e",
+     "subject": "Stronger colour for keyboard focus",
+     "date": "2026-12-19T11:06:00Z"
+    },
+    {
+     "index": 19,
+     "short": "f8402a1",
+     "subject": "Rename the tagline",
+     "date": "2026-12-20T12:23:00Z"
+    }
+   ]
+  },
+  {
+   "at": 409,
+   "type": "check",
+   "summary": "Add hot cocoa twice and check that the order total reads ₹300.",
+   "steps": [
+    {
+     "do": "open",
+     "path": "/"
+    },
+    {
+     "do": "click",
+     "target": {
+      "role": "button",
+      "name": "Add hot cocoa"
+     }
+    },
+    {
+     "do": "click",
+     "target": {
+      "role": "button",
+      "name": "Add hot cocoa"
+     }
+    },
+    {
+     "expect": "text",
+     "target": {
+      "css": "p:has(strong), .total, #total"
+     },
+     "contains": "₹300"
+    }
+   ]
+  },
+  {
+   "at": 409,
+   "type": "testing",
+   "index": 19,
+   "why": "newest"
+  },
+  {
+   "at": 2269,
+   "type": "verdict",
+   "index": 19,
+   "verdict": "broken",
+   "note": "Expected “₹300”, saw “Total ₹0150150”.",
+   "shot": "v-01-f8402a1.jpg",
+   "ms": 1831
+  },
+  {
+   "at": 2269,
+   "type": "testing",
+   "index": 17,
+   "why": "looking back"
+  },
+  {
+   "at": 3948,
+   "type": "verdict",
+   "index": 17,
+   "verdict": "broken",
+   "note": "Expected “₹300”, saw “Total ₹0150150”.",
+   "shot": "v-02-01fa99d.jpg",
+   "ms": 1648
+  },
+  {
+   "at": 3948,
+   "type": "testing",
+   "index": 15,
+   "why": "looking back"
+  },
+  {
+   "at": 5617,
+   "type": "verdict",
+   "index": 15,
+   "verdict": "broken",
+   "note": "Expected “₹300”, saw “Total ₹0150150”.",
+   "shot": "v-03-2975c1b.jpg",
+   "ms": 1643
+  },
+  {
+   "at": 5617,
+   "type": "testing",
+   "index": 11,
+   "why": "looking back"
+  },
+  {
+   "at": 6382,
+   "type": "verdict",
+   "index": 11,
+   "verdict": "works",
+   "note": "Everything behaved as it should.",
+   "shot": "v-04-3ce9bac.jpg",
+   "ms": 735
+  },
+  {
+   "at": 6383,
+   "type": "narrow",
+   "good": 11,
+   "bad": 15
+  },
+  {
+   "at": 6383,
+   "type": "testing",
+   "index": 13,
+   "why": "halfway"
+  },
+  {
+   "at": 8065,
+   "type": "verdict",
+   "index": 13,
+   "verdict": "broken",
+   "note": "Expected “₹300”, saw “Total ₹0150150”.",
+   "shot": "v-05-f0e6739.jpg",
+   "ms": 1648
+  },
+  {
+   "at": 8065,
+   "type": "narrow",
+   "good": 11,
+   "bad": 13
+  },
+  {
+   "at": 8065,
+   "type": "testing",
+   "index": 12,
+   "why": "halfway"
+  },
+  {
+   "at": 8829,
+   "type": "verdict",
+   "index": 12,
+   "verdict": "works",
+   "note": "Everything behaved as it should.",
+   "shot": "v-06-833c4ed.jpg",
+   "ms": 729
+  },
+  {
+   "at": 8829,
+   "type": "narrow",
+   "good": 12,
+   "bad": 13
+  },
+  {
+   "at": 8829,
+   "type": "culprit",
+   "index": 13,
+   "before": "v-06-833c4ed.jpg",
+   "after": "v-05-f0e6739.jpg"
+  },
+  {
+   "at": 8843,
+   "type": "reason",
+   "why": "The app now reads each price from the menu card on the page, where it is stored as text rather than a number. So adding two cocoas sticks the prices side by side (\"150\" and \"150\" become \"0150150\") instead of adding them up to ₹300.",
+   "lines": [
+    "return document.getElementById(id).dataset.price;"
+   ]
+  },
+  {
+   "at": 9612,
+   "type": "proof",
+   "how": "undo",
+   "note": "I took this one change out of today's version, and the bug went away.",
+   "verdict": "works",
+   "shot": "proof-undo.jpg",
+   "ms": 727
+  },
+  {
+   "at": 9612,
+   "type": "closed",
+   "status": "solved",
+   "culprit": 13,
+   "proof": "undo",
+   "tested": 6
+  }
+ ]
+}

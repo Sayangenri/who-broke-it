@@ -1,0 +1,367 @@
+{
+ "recorded": "2026-12-30T03:28:08.372Z",
+ "events": [
+  {
+   "at": 27,
+   "type": "open",
+   "complaint": "I add things to the shopping list, but when I open the page again they're gone.",
+   "suspects": [
+    {
+     "index": 0,
+     "short": "de83f52",
+     "subject": "Shopping list",
+     "date": "2026-12-01T09:00:00Z"
+    },
+    {
+     "index": 1,
+     "short": "2d03588",
+     "subject": "Green background",
+     "date": "2026-12-02T10:17:00Z"
+    },
+    {
+     "index": 2,
+     "short": "7fb0c91",
+     "subject": "Form on one line",
+     "date": "2026-12-03T11:34:00Z"
+    },
+    {
+     "index": 3,
+     "short": "a3e4df2",
+     "subject": "Rows for the items",
+     "date": "2026-12-04T12:51:00Z"
+    },
+    {
+     "index": 4,
+     "short": "02eb6e3",
+     "subject": "Ignore empty items",
+     "date": "2026-12-05T13:08:00Z"
+    },
+    {
+     "index": 5,
+     "short": "0792785",
+     "subject": "Dark green button",
+     "date": "2026-12-06T14:25:00Z"
+    },
+    {
+     "index": 6,
+     "short": "54e2bee",
+     "subject": "Use clearer names in the storage code",
+     "date": "2026-12-07T15:42:00Z"
+    },
+    {
+     "index": 7,
+     "short": "3e7d09c",
+     "subject": "Focus the box when the page opens",
+     "date": "2026-12-08T16:59:00Z"
+    },
+    {
+     "index": 8,
+     "short": "5bee773",
+     "subject": "Fix the last change",
+     "date": "2026-12-09T09:16:00Z"
+    },
+    {
+     "index": 9,
+     "short": "889ee65",
+     "subject": "Count the items",
+     "date": "2026-12-10T10:33:00Z"
+    },
+    {
+     "index": 10,
+     "short": "094f7d7",
+     "subject": "Larger title",
+     "date": "2026-12-11T11:50:00Z"
+    },
+    {
+     "index": 11,
+     "short": "0a582b9",
+     "subject": "Newest items first",
+     "date": "2026-12-12T12:07:00Z"
+    },
+    {
+     "index": 12,
+     "short": "16844ae",
+     "subject": "Tap an item to tick it off",
+     "date": "2026-12-13T13:24:00Z"
+    },
+    {
+     "index": 13,
+     "short": "9d7fe4f",
+     "subject": "Example in the empty box",
+     "date": "2026-12-14T14:41:00Z"
+    },
+    {
+     "index": 14,
+     "short": "febdfff",
+     "subject": "Softer placeholder",
+     "date": "2026-12-15T15:58:00Z"
+    },
+    {
+     "index": 15,
+     "short": "dbea8bf",
+     "subject": "Stop the browser suggesting old words",
+     "date": "2026-12-16T16:15:00Z"
+    },
+    {
+     "index": 16,
+     "short": "7f181a6",
+     "subject": "Hand pointer on items",
+     "date": "2026-12-17T09:32:00Z"
+    },
+    {
+     "index": 17,
+     "short": "6512053",
+     "subject": "Say “Nothing to buy” when empty",
+     "date": "2026-12-18T10:49:00Z"
+    },
+    {
+     "index": 18,
+     "short": "bb6837e",
+     "subject": "Outline for keyboard users",
+     "date": "2026-12-19T11:06:00Z"
+    },
+    {
+     "index": 19,
+     "short": "03b2e4e",
+     "subject": "Change the title",
+     "date": "2026-12-20T12:23:00Z"
+    }
+   ]
+  },
+  {
+   "at": 379,
+   "type": "check",
+   "summary": "Add an item to the shopping list, reload the page, and the item should still be listed.",
+   "steps": [
+    {
+     "do": "open",
+     "path": "/"
+    },
+    {
+     "do": "fill",
+     "target": {
+      "label": "Add an item"
+     },
+     "text": "Zebra crackers"
+    },
+    {
+     "do": "click",
+     "target": {
+      "role": "button",
+      "name": "Add"
+     }
+    },
+    {
+     "expect": "visible",
+     "target": {
+      "text": "Zebra crackers"
+     }
+    },
+    {
+     "do": "wait",
+     "ms": 1000
+    },
+    {
+     "do": "reload"
+    },
+    {
+     "expect": "visible",
+     "target": {
+      "text": "Zebra crackers"
+     }
+    }
+   ]
+  },
+  {
+   "at": 380,
+   "type": "testing",
+   "index": 19,
+   "why": "newest"
+  },
+  {
+   "at": 3147,
+   "type": "verdict",
+   "index": 19,
+   "verdict": "broken",
+   "note": "“Zebra crackers” never appeared.",
+   "shot": "v-01-03b2e4e.jpg",
+   "ms": 2728
+  },
+  {
+   "at": 3147,
+   "type": "testing",
+   "index": 17,
+   "why": "looking back"
+  },
+  {
+   "at": 5741,
+   "type": "verdict",
+   "index": 17,
+   "verdict": "broken",
+   "note": "“Zebra crackers” never appeared.",
+   "shot": "v-02-6512053.jpg",
+   "ms": 2561
+  },
+  {
+   "at": 5741,
+   "type": "testing",
+   "index": 15,
+   "why": "looking back"
+  },
+  {
+   "at": 8326,
+   "type": "verdict",
+   "index": 15,
+   "verdict": "broken",
+   "note": "“Zebra crackers” never appeared.",
+   "shot": "v-03-dbea8bf.jpg",
+   "ms": 2551
+  },
+  {
+   "at": 8326,
+   "type": "testing",
+   "index": 11,
+   "why": "looking back"
+  },
+  {
+   "at": 10911,
+   "type": "verdict",
+   "index": 11,
+   "verdict": "broken",
+   "note": "“Zebra crackers” never appeared.",
+   "shot": "v-04-0a582b9.jpg",
+   "ms": 2552
+  },
+  {
+   "at": 10911,
+   "type": "testing",
+   "index": 3,
+   "why": "looking back"
+  },
+  {
+   "at": 12610,
+   "type": "verdict",
+   "index": 3,
+   "verdict": "works",
+   "note": "Everything behaved as it should.",
+   "shot": "v-05-a3e4df2.jpg",
+   "ms": 1664
+  },
+  {
+   "at": 12610,
+   "type": "narrow",
+   "good": 3,
+   "bad": 11
+  },
+  {
+   "at": 12610,
+   "type": "testing",
+   "index": 7,
+   "why": "halfway"
+  },
+  {
+   "at": 12976,
+   "type": "verdict",
+   "index": 7,
+   "verdict": "skip",
+   "note": "This version crashes as it starts: Unexpected token ';'",
+   "shot": "v-06-3e7d09c.jpg",
+   "ms": 334
+  },
+  {
+   "at": 12977,
+   "type": "testing",
+   "index": 6,
+   "why": "neighbour"
+  },
+  {
+   "at": 15557,
+   "type": "verdict",
+   "index": 6,
+   "verdict": "broken",
+   "note": "“Zebra crackers” never appeared.",
+   "shot": "v-07-54e2bee.jpg",
+   "ms": 2549
+  },
+  {
+   "at": 15557,
+   "type": "narrow",
+   "good": 3,
+   "bad": 6
+  },
+  {
+   "at": 15557,
+   "type": "testing",
+   "index": 4,
+   "why": "halfway"
+  },
+  {
+   "at": 17243,
+   "type": "verdict",
+   "index": 4,
+   "verdict": "works",
+   "note": "Everything behaved as it should.",
+   "shot": "v-08-02eb6e3.jpg",
+   "ms": 1658
+  },
+  {
+   "at": 17243,
+   "type": "narrow",
+   "good": 4,
+   "bad": 6
+  },
+  {
+   "at": 17243,
+   "type": "testing",
+   "index": 5,
+   "why": "halfway"
+  },
+  {
+   "at": 18942,
+   "type": "verdict",
+   "index": 5,
+   "verdict": "works",
+   "note": "Everything behaved as it should.",
+   "shot": "v-09-0792785.jpg",
+   "ms": 1670
+  },
+  {
+   "at": 18942,
+   "type": "narrow",
+   "good": 5,
+   "bad": 6
+  },
+  {
+   "at": 18942,
+   "type": "culprit",
+   "index": 6,
+   "before": "v-09-0792785.jpg",
+   "after": "v-07-54e2bee.jpg"
+  },
+  {
+   "at": 18959,
+   "type": "reason",
+   "why": "The app now saves your shopping list under a new name, but when the page opens it still appears to look under the old name. So the things you add are stored, but never found again.",
+   "lines": [
+    "localStorage.setItem('groceries', JSON.stringify(groceries));"
+   ]
+  },
+  {
+   "at": 20693,
+   "type": "proof",
+   "how": "undo",
+   "note": "I took this one change out of today's version, and the bug went away.",
+   "verdict": "works",
+   "shot": "proof-undo.jpg",
+   "ms": 1687
+  },
+  {
+   "at": 20693,
+   "type": "closed",
+   "status": "solved",
+   "culprit": 6,
+   "proof": "undo",
+   "tested": 9
+  }
+ ]
+}

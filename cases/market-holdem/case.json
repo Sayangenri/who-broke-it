@@ -1,0 +1,61 @@
+{
+  "title": "The guide that went quiet",
+  "where": "market-holdem, a real project of the author's",
+  "complaint": "Screen readers no longer understand the \"How it works\" steps on the home page. The steps used to be a proper list.",
+  "repo": "https://github.com/Sayangenri/market-holdem.git",
+  "at": "5f025d6",
+  "paths": [
+    "app",
+    "sdk"
+  ],
+  "real": true,
+  "app": {
+    "kind": "command",
+    "install": [
+      "npm",
+      "ci",
+      "--ignore-scripts",
+      "--no-audit",
+      "--no-fund"
+    ],
+    "lockfile": "package-lock.json",
+    "cwd": "app",
+    "start": [
+      "npx",
+      "next",
+      "dev",
+      "-p",
+      "$PORT"
+    ]
+  },
+  "settleMs": 1200,
+  "viewport": {
+    "width": 1100,
+    "height": 760
+  },
+  "check": {
+    "summary": "Open the home page and check that the \"How it works\" section shows its steps in a real list whose list meaning isn't overridden by another role.",
+    "steps": [
+      {
+        "do": "open",
+        "path": "/"
+      },
+      {
+        "expect": "visible",
+        "target": {
+          "css": "#how ol:not([role]), #how ul:not([role]), #how ol[role=list], #how ul[role=list], #how [role=list]"
+        }
+      }
+    ]
+  },
+  "story": {
+    "reason": {
+      "why": "The new \"How it works\" guide still looks like a numbered list in the code, but it tells screen readers to treat it as a set of tabs instead. That label replaces the list meaning, so the steps are no longer announced as a proper list.",
+      "lines": [
+        "<ol className=\"order-1 lg:order-2 grid grid-cols-4 lg:grid-cols-1 gap-2 lg:gap-2.5\" role=\"tablist\" aria-label=\"Steps\">",
+        "role=\"tab\""
+      ]
+    }
+  },
+  "look": "#how"
+}

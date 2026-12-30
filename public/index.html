@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who Broke It?</title>
+<meta name="description" content="Your app worked last week. A detective agent runs its old versions until it finds the change that broke it, then proves it.">
+<meta name="theme-color" content="#c9d8d3">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Who Broke It?</h1>
+  <p>Every app has a past. Each change is a suspect, and one of them did it.</p>
+</header>
+
+<main>
+  <nav class="cases" id="cases" aria-label="Cases"></nav>
+
+  <section class="scene" aria-labelledby="case-title">
+    <div class="brief">
+      <div>
+        <h2 id="case-title"></h2>
+        <p id="complaint" class="typed"></p>
+      </div>
+      <figure class="crime"><button type="button" class="photo" id="crime"></button><figcaption id="crime-is">The app today</figcaption></figure>
+    </div>
+
+    <div class="wall" id="wall">
+      <div class="lights" aria-hidden="true"></div>
+      <div class="line" id="line" role="radiogroup" aria-label="Suspects, oldest change first"></div>
+    </div>
+    <div class="ends" aria-hidden="true"><span>Oldest change</span><span>Newest change</span></div>
+
+    <div class="desk">
+      <div class="inspector" aria-hidden="true"></div>
+      <div class="talk">
+        <p id="say" role="status" aria-live="polite"></p>
+        <div class="card" id="card" hidden><span id="card-no"></span><strong id="card-name"></strong><span id="card-date"></span></div>
+        <div class="actions" id="actions"></div>
+        <p class="fine" id="fine"></p>
+      </div>
+    </div>
+
+    <section class="evidence" id="evidence" hidden>
+      <h3>Evidence</h3>
+      <p id="plan"></p>
+      <ol id="photos"></ol>
+    </section>
+
+    <section class="verdict" id="verdict" hidden aria-labelledby="verdict-title">
+      <h3 id="verdict-title"></h3>
+      <p id="why"></p>
+      <pre id="lines" hidden></pre>
+      <div class="pairs" id="pairs"></div>
+      <div id="proof"></div>
+      <p id="score"></p>
+      <div class="actions" id="again"></div>
+    </section>
+  </section>
+
+  <section class="how">
+    <h2>What the detective really does</h2>
+    <p>You write one sentence about what's wrong. Claude turns it into steps a browser can perform. Then plain code takes over: it runs an old version of the app on a <a href="https://sprites.dev">Fly.io Sprite</a>, tries the steps, takes a photo, and halves the list of suspects each time. At the end it removes the guilty change from today's version. If the bug goes away, the case is closed.</p>
+    <p>The three sample apps and their authors are made up. The fourth case is a real bug it traced in one of my own projects.</p>
+    <p>To use it on your own project, see <a href="https://github.com/Sayangenri/who-broke-it">the code on GitHub</a>.</p>
+  </section>
+</main>
+<dialog id="big"><form method="dialog"><button aria-label="Close photo">Close</button></form><img alt=""><p></p></dialog>
+<noscript><p>This page needs JavaScript.</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
